@@ -290,3 +290,8 @@ rf-signal-classification-cnn/
 ## Author
 
 **Truong Phuc Thinh**
+
+## License
+
+This project is released under the MIT License. See [`LICENSE`](LICENSE) for
+details.
