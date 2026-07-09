@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Datasets, checkpoints, and generated experiment artifacts.
+data/
+*.pt
+*.pth
+*.pdf
+results/runs/
+.tmp-pdf/

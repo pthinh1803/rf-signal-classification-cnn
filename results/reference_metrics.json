@@ -1,0 +1,13 @@
+{
+  "status": "reference_only_not_reproduced",
+  "model": "TFDACA-Lite Net (RaCoM Advanced)",
+  "activation": "ACONC",
+  "learnable_parameters": 98460,
+  "validation_accuracy": 0.9048,
+  "macro_precision": 0.9070,
+  "macro_recall": 0.9045,
+  "macro_f1": 0.9044,
+  "weighted_f1": 0.9046,
+  "validation_samples": 15360
+}
+
